@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8f7f0">
+  <meta name="description" content="How Same Blocks uses Google Play Games information, stores pending scores, displays public leaderboards, and provides privacy and deletion controls.">
+  <title>Privacy Policy — Same Blocks</title>
+  <link rel="canonical" href="https://psiminski.github.io/privacy.html">
+  <style>
+    :root { --paper: #f8f7f0; --ink: #213e40; --muted: #526966; --green: #27675c; --line: #dce4d9; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.75; }
+    a { color: var(--green); text-underline-offset: 4px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid var(--green); outline-offset: 5px; }
+    .skip-link { position: absolute; top: -80px; left: 16px; z-index: 2; padding: 10px 16px; background: white; border-radius: 8px; }
+    .skip-link:focus { top: 12px; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    .site-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 25px; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font-weight: 800; font-size: 19px; }
+    .brand-mark { display: grid; grid-template-columns: repeat(2, 13px); gap: 3px; }
+    .brand-mark span { width: 13px; height: 13px; border-radius: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 14px; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    main { max-width: 760px; padding-block: 52px 60px; }
+    .eyebrow { color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; }
+    h1 { margin: 12px 0 14px; font-size: clamp(36px, 5vw, 52px); line-height: 1.12; letter-spacing: -0.045em; }
+    .updated { margin: 0 0 28px; color: var(--muted); font-size: 14px; }
+    .summary { padding: 22px 26px; border: 1px solid #c9d9cc; border-radius: 16px; background: #e7eee1; }
+    .summary p { margin: 0; }
+    .toc { margin-top: 26px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .toc ul { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+    section { margin-top: 34px; }
+    h2 { margin: 0 0 12px; font-size: 23px; line-height: 1.3; letter-spacing: -0.025em; }
+    h3 { margin: 24px 0 8px; font-size: 17px; }
+    p { margin: 12px 0; }
+    ul, ol { padding-left: 24px; }
+    li { margin-block: 7px; }
+    .table-wrap { overflow-x: auto; margin-block: 20px; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+    caption { padding: 12px 16px; text-align: left; font-weight: 700; background: #e7eee1; }
+    th, td { padding: 14px 16px; vertical-align: top; }
+    th { font-weight: 700; }
+    thead { background: #eef1e8; }
+    tbody tr + tr { border-top: 1px solid var(--line); }
+    tbody th { width: 27%; }
+    code { overflow-wrap: anywhere; font-size: 0.9em; }
+    .site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding-block: 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .site-footer p { margin: 0; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 32px); }
+      .site-header { align-items: flex-start; flex-direction: column; gap: 8px; padding-block: 18px; }
+      main { padding-block: 36px 40px; }
+      .summary { padding: 18px; }
+      th, td { padding: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Same Blocks home">
+      <span class="brand-mark" aria-hidden="true"><span style="background: #f19b9b"></span><span style="background: #f2d680"></span><span style="background: #a3d598"></span><span style="background: #94ace6"></span></span>
+      Same Blocks
+    </a>
+    <nav aria-label="Main navigation"><a href="index.html">About the game</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Same Blocks</p>
+    <h1>Privacy policy</h1>
+    <p class="updated">Last updated: <time datetime="2026-12-30">30 December 2026</time></p>
+    <div class="summary">
+      <p>Same Blocks uses Google Play Games to identify players, save completed-run scores, and display online leaderboards. Pending scores are kept in the app's private storage on your device. You can play the puzzle without completing Play Games sign-in.</p>
+    </div>
+    <nav class="toc" aria-label="Privacy policy contents">
+      <ul><li><a href="#information">Information used</a></li><li><a href="#sharing">Sharing</a></li><li><a href="#retention">Storage</a></li><li><a href="#choices">Your choices</a></li><li><a href="#website">This website</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+
+    <section id="scope" aria-labelledby="scope-title">
+      <h2 id="scope-title">1. Who this policy covers</h2>
+      <p>This policy covers the Same Blocks Android game, package <code>com.silverbit.sameblocks</code>, and its informational website at <a href="https://psiminski.github.io/">psiminski.github.io</a>. The game and website are maintained by <a href="https://github.com/psiminski">psiminski</a>. Contact details are provided below.</p>
+      <p>The current game includes Google Play Games sign-in and leaderboards. It does not include advertising or analytics SDKs, an in-game chat service, or a separate account system operated by the maintainer.</p>
+    </section>
+
+    <section id="information" aria-labelledby="information-title">
+      <h2 id="information-title">2. Information the game accesses and uses</h2>
+      <p>On Android, the Google Play Games SDK may try to sign in an existing player when the game starts. If authentication is incomplete, the High scores popup offers a sign-in button. Google handles account selection, authorization, and any Play Games profile setup; the game does not receive your Google password.</p>
+      <div class="table-wrap" role="region" aria-label="Information used by Same Blocks" tabindex="0">
+        <table>
+          <caption>Information and its purpose</caption>
+          <thead><tr><th scope="col">Information</th><th scope="col">How it is used</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Play Games player identifier</th><td>Associates score submissions and queued uploads with the authenticated player. Pending scores created before the first successful sign-in are assigned to that player.</td></tr>
+            <tr><th scope="row">Gamer names, scores, and ranks</th><td>Displays public leaderboard entries and the signed-in player's best score. These entries can include other players' gamer names and rankings.</td></tr>
+            <tr><th scope="row">Completed-run scores and their calendar periods</th><td>Saves and compares best runs in the Daily, Monthly, Yearly, and Total leaderboards. A score is recorded when the board overflows; restarting an unfinished run does not submit that run.</td></tr>
+            <tr><th scope="row">App and sign-in diagnostics</th><td>Writes the app package, game project identifier, authentication outcome, and available error codes to Android's device logs to help troubleshoot sign-in. These app-generated logs are not automatically uploaded to a maintainer-operated server.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Google-provided information is used for the sign-in, score synchronization, and leaderboard features described here. Same Blocks does not use this information for advertising, profiling, or sale. Its handling of Google API information follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including applicable Limited Use requirements.</p>
+    </section>
+
+    <section id="sharing" aria-labelledby="sharing-title">
+      <h2 id="sharing-title">3. Google services and public rankings</h2>
+      <p>Scores are sent to Google Play Games and associated with your Play Games player identity. The app retrieves leaderboard entries from Google to display rankings. Your gamer name, scores, and rank may be visible to other players according to your Play Games profile and sharing settings.</p>
+      <p>The maintainer does not operate a separate score database or backend for these features. Google operates the authentication and leaderboard services and may process account, device, service usage, and diagnostic information under its own policies. Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://developer.android.com/games/pgs/terms">Google Play Games Services terms</a> for information about Google's processing.</p>
+    </section>
+
+    <section id="retention" aria-labelledby="retention-title">
+      <h2 id="retention-title">4. Local storage, retention, and security</h2>
+      <p>The current board, move count, and running score are held in memory during play. The Android app also keeps a queue of unacknowledged completed-run scores in app-private device storage. A queued entry includes the score, leaderboard period, and the player's identifier after it is assigned to a signed-in player. The app keeps the best queued score for a player and period.</p>
+      <p>Queued entries are removed after Google acknowledges their submissions. An entry can remain on the device while sign-in, connectivity, or a required leaderboard is unavailable. Android controls the retention of device logs. Android may also back up or restore app data according to your device and account settings; see <a href="https://developer.android.com/identity/data/autobackup">Android app backup information</a>.</p>
+      <p>Google retains information submitted to Play Games under its own policies and the controls available for your Google account. Removing a local queue entry does not delete a score already stored by Google. Google account authentication and communication with Play Games are handled by Google's SDK.</p>
+    </section>
+
+    <section id="choices" aria-labelledby="choices-title">
+      <h2 id="choices-title">5. Your choices and data deletion</h2>
+      <ul>
+        <li><strong>Play without completing sign-in.</strong> The puzzle remains playable when Play Games authentication is canceled or unavailable. Online leaderboards and score uploads require an authenticated player.</li>
+        <li><strong>Manage your Play Games identity and visibility.</strong> Use Google's Play Games profile and account settings to manage the account used for the game and how your gaming activity is shared.</li>
+        <li><strong>Remove local data.</strong> Clear Same Blocks' app storage through Android settings to remove its local queued scores. This can discard scores that have not yet synced. Device backups are controlled separately by Android and your Google account settings.</li>
+        <li><strong>Manage or delete Play Games data.</strong> Follow Google's <a href="https://support.google.com/googleplay/answer/9130646?hl=en">instructions for deleting Play Games data or a Play Games profile</a>. Local app-data removal does not delete cloud leaderboard entries.</li>
+        <li><strong>Ask a privacy question.</strong> Use the contact route below for questions about the game's data handling or assistance with a request.</li>
+      </ul>
+    </section>
+
+    <section id="families" aria-labelledby="families-title">
+      <h2 id="families-title">6. Google account and family settings</h2>
+      <p>Google Play Games features are subject to Google's account eligibility, age, and parental-control settings. Parents and guardians can manage a child's Google account and access to Google services using Google's family controls. Contact the maintainer with questions about the information used by this game.</p>
+    </section>
+
+    <section id="website" aria-labelledby="website-title">
+      <h2 id="website-title">7. This website and support messages</h2>
+      <p>This informational website is hosted on GitHub Pages. These pages contain no advertising scripts, analytics scripts, contact forms, or custom tracking cookies. GitHub records visitors' IP addresses for security when serving GitHub Pages websites. Its handling of hosting and support-platform information is described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <p>If you contact the maintainer through a GitHub issue, GitHub processes your account information and message under its policies. The maintainer can read the message to answer your question or handle your request. Public issues are visible to other visitors and remain available until edited or removed under GitHub's controls.</p>
+    </section>
+
+    <section id="changes" aria-labelledby="changes-title">
+      <h2 id="changes-title">8. Changes to this policy</h2>
+      <p>This policy describes the current app and website. If features or data practices change, this page will be updated and its revision date changed. Additional notice and authorization will be provided when required for a new use of Google information.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">9. Developer and privacy contact</h2>
+      <p>Maintainer: <a href="https://github.com/psiminski">psiminski</a>.</p>
+      <p>For support and privacy inquiries, <a href="https://github.com/psiminski/psiminski.github.io/issues">open an issue in the Same Blocks website repository</a>. Start with a general description of your question. Do not post passwords, account identifiers, or other private information in a public issue.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Same Blocks · Maintained by psiminski</p>
+    <div class="footer-links"><a href="index.html">About the game</a><a href="#contact">Contact</a></div>
+  </footer>
+</body>
+</html>
